@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name • Links</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;600&display=swap');
+        body { font-family: 'Inter', system-ui; }
+        .title-font { font-family: 'Space Grotesk', sans-serif; }
+        .button {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .button:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-zinc-950 via-purple-950 to-black text-white min-h-screen flex flex-col items-center justify-center p-6">
+    <div class="w-full max-w-md">
+        
+        <!-- === CHANGE THIS: COSKI (upload your photo to Imgur or any free image host and replace the URL) === -->
+        <div class="flex justify-center mb-8">
+            <div class="w-36 h-36 rounded-3xl overflow-hidden border-4 border-purple-400 shadow-2xl ring-4 ring-purple-500/30">
+                <img src="https://via.placeholder.com/300x300/4B0082/FFFFFF?text=Your+Photo" 
+                     alt=" COSKI " 
+                     class="w-full h-full object-cover">
+            </div>
+        </div>
+
+        <!-- === CHANGE THESE: COSKI, HANDLE, AND BIO === -->
+        <div class="text-center mb-10">
+            <h1 class="title-font text-5xl font-semibold tracking-tight mb-2">YOUR NAME</h1>
+            <p class="text-purple-300 text-xl">@yourusername</p>
+            <p class="mt-4 text-zinc-400 max-w-xs mx-auto">Short bio or tagline goes here. Keep it under 2 lines for best mobile look.</p>
+        </div>
+
+        <!-- === LINKS SECTION === -->
+        <!-- Copy the entire <a> block below as many times as you need and customize the href and text/icon -->
+        <div class="space-y-4">
+
+            <!-- EXAMPLE LINK 1 - Change the href and the text inside <span> -->
+            <a href="https://x.com/0xcoski1000x" 
+               target="_blank" 
+               class="button flex items-center justify-between bg-white/10 hover:bg-white/20 backdrop-blur-xl px-8 py-6 rounded-3xl text-xl font-medium">
+                <div class="flex items-center gap-4">
+                    <i class="fa-brands fa-x-twitter text-3xl"></i>   <!-- Change icon if needed -->
+                    <span>X (Twitter)</span>
+                </div>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <!-- EXAMPLE LINK 2 - Instagram -->
+            <a href="https://www.instagram.com/coski1000x?igsh=bmlzdHVpOGV5MmFx" 
+               target="_blank" 
+               class="button flex items-center justify-between bg-white/10 hover:bg-white/20 backdrop-blur-xl px-8 py-6 rounded-3xl text-xl font-medium">
+                <div class="flex items-center gap-4">
+                    <i class="fa-brands fa-instagram text-3xl"></i>
+                    <span>Instagram</span>
+                </div>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <!-- EXAMPLE LINK 3 - TikTok -->
+            <a href="https://www.tiktok.com/@0xcoski?_r=1&_t=ZS-95h0pb6UKc " 
+               target="_blank" 
+               class="button flex items-center justify-between bg-white/10 hover:bg-white/20 backdrop-blur-xl px-8 py-6 rounded-3xl text-xl font-medium">
+                <div class="flex items-center gap-4">
+                    <i class="fa-brands fa-tiktok text-3xl"></i>
+                    <span>TikTok</span>
+                </div>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <!-- EXAMPLE LINK 4 - YouTube -->
+            <a href="https://youtube.com/@0xcoski1000x?si=cpWSqA5QTRRSdCfm " 
+               target="_blank" 
+               class="button flex items-center justify-between bg-white/10 hover:bg-white/20 backdrop-blur-xl px-8 py-6 rounded-3xl text-xl font-medium">
+                <div class="flex items-center gap-4">
+                    <i class="fa-brands fa-youtube text-3xl"></i>
+                    <span>YouTube</span>
+                </div>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <!-- ADD MORE LINKS BELOW BY COPYING ONE OF THE BLOCKS ABOVE -->
+            <!-- Example of a generic link (website, affiliate, etc.) -->
+            <!-- 
+            <a href="https://YOUR-LINK-HERE.com" 
+               target="_blank" 
+               class="button flex items-center justify-between bg-white/10 hover:bg-white/20 backdrop-blur-xl px-8 py-6 rounded-3xl text-xl font-medium">
+                <div class="flex items-center gap-4">
+                    <i class="fa-solid fa-link text-3xl"></i>
+                    <span>Your Custom Link Name</span>
+                </div>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            -->
+
+        </div>
+
+        <!-- Footer note (optional - change or delete) -->
+        <div class="text-center text-zinc-500 text-sm mt-12">
+            Single-file HTML • No fees • Fully customizable
+        </div>
+    </div>
+</body>
+</html>
